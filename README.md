@@ -27,3 +27,7 @@ python3 -m http.server 8080
 - `index.html`：页面与画布容器
 - `game.js`：核心游戏逻辑
 - `README.md`：说明文档
+
+## Build
+
+- Build: T-20260304-GAME-009
