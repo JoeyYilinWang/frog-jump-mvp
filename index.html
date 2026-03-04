@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>青蛙跳跳 (Frog Jump) MVP</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+    }
+    .wrap { text-align: center; }
+    canvas {
+      border: 2px solid #334155;
+      border-radius: 10px;
+      background: linear-gradient(#1e293b, #0b1020);
+      box-shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+    .hint { margin-top: 8px; opacity: .85; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <canvas id="game" width="400" height="600"></canvas>
+    <div class="hint">← → 移动，自动跳跃。掉出屏幕则结束，按 R 重开。</div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
